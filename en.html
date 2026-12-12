@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(l,a){var K='feschlab3d-langue',d=document,n=navigator,h=location.hostname,c=null;try{c=localStorage.getItem(K)}catch(e){}d.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-langue]');if(t)try{localStorage.setItem(K,t.getAttribute('data-langue'))}catch(x){}},true);if(h!=='feschlab3d.com'&&h!=='localhost'&&h!=='127.0.0.1')return;var u=new URL(a,location.href);if(c!=='fr'&&c!=='en'){if(n.webdriver||/bot|crawl|spider|slurp|preview|headless|lighthouse/i.test(n.userAgent||''))return;try{var r=new URL(d.referrer);if(r.origin===u.origin&&r.pathname===u.pathname)return}catch(x){}c=String(n.languages&&n.languages[0]||n.language||'').toLowerCase().indexOf('fr')?'en':'fr'}if(c!==l)location.replace(u.pathname+location.search+location.hash)})('en','./');</script>
+<title>FeschLab3D Models · 3D models for life and Earth sciences</title>
+<meta name="description" content="3D models for life and Earth sciences in middle school and high school: cells, the muscle fibre, the chemical synapse, Andean subduction. Explore them in the browser, in English and French.">
+<link rel="canonical" href="https://feschlab3d.com/models/en">
+<link rel="alternate" hreflang="fr" href="https://feschlab3d.com/models/">
+<link rel="alternate" hreflang="en" href="https://feschlab3d.com/models/en">
+<link rel="alternate" hreflang="x-default" href="https://feschlab3d.com/models/en">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="blason-models-256.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FeschLab3D">
+<meta property="og:title" content="FeschLab3D Models · 3D models for life and Earth sciences">
+<meta property="og:description" content="3D models for life and Earth sciences in middle school and high school: cells, the muscle fibre, the chemical synapse, Andean subduction. Explore them in the browser, in English and French.">
+<meta property="og:url" content="https://feschlab3d.com/models/en">
+<meta property="og:image" content="https://feschlab3d.com/models/blason-models-512.png">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta name="theme-color" content="#f5ede8">
+<style>
+@font-face{font-family:"Atkinson Hyperlegible";src:url(fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible";src:url(fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Libre Caslon Display";src:url(fonts/libre-caslon-display-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+:root{--fond:#f5ede8;--encre:#262626;--orange:#c75d1a;--brique:#8d250d;--bleu:#36487e;--carte:#fffaf6;--trait:#e2d3c8;--doux:#4a4a4a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--fond);color:var(--encre);font:17px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif}
+a{color:var(--bleu)}
+a:focus-visible{outline:3px solid var(--bleu);outline-offset:3px;border-radius:4px}
+.haut{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:1080px;margin:0 auto;padding:14px 20px;font-size:15px}
+/* (6/12/2026) le bouton de retour à l’accueil, le même dans toutes les sections du site */
+.haut .site{display:inline-flex;align-items:center;gap:6px;padding:3px 13px 3px 11px;border:1px solid var(--encre);border-radius:999px;color:var(--encre);font-weight:700;text-decoration:none}
+.haut .site:hover{background:var(--carte)}
+.haut .site svg{width:16px;height:16px;flex:0 0 auto}
+.haut .site .fleche{color:var(--doux)}
+.beta{max-width:1080px;margin:0 auto;padding:0 20px;font-size:14.5px;line-height:1.45;color:var(--doux)}
+.beta strong{display:inline-block;padding:0 8px;margin-right:2px;border:1px solid var(--orange);border-radius:999px;color:var(--brique);font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.lang{display:inline-flex;border:1px solid var(--encre);border-radius:999px;overflow:hidden}
+.lang a{padding:3px 12px;color:var(--encre);text-decoration:none}
+.lang a[aria-current]{background:var(--encre);color:var(--fond)}
+.titre{text-align:center;padding:0 20px}
+.titre h1{margin:0;line-height:0}
+.titre h1 img{width:min(250px,64vw);height:auto}
+.accroche{font-family:"Libre Caslon Display",Georgia,serif;font-size:clamp(27px,4.4vw,42px);line-height:1.15;margin:6px auto 0;max-width:24ch;color:var(--brique)}
+.intro{max-width:64ch;margin:16px auto 0;color:var(--doux)}
+main{max-width:1080px;margin:0 auto;padding:32px 20px 44px}
+.liste{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.grille{display:grid;grid-template-columns:1fr;gap:26px;list-style:none;margin:0;padding:0}
+@media (min-width:760px){.grille{grid-template-columns:1fr 1fr}}
+.carte{position:relative;display:flex;flex-direction:column;background:var(--carte);border:1px solid var(--trait);border-top:4px solid var(--orange);border-radius:12px;overflow:hidden;transition:box-shadow .15s,transform .15s}
+.carte:hover{box-shadow:0 8px 24px rgba(38,38,38,.13);transform:translateY(-2px)}
+.carte:focus-within{outline:3px solid var(--bleu);outline-offset:3px}
+.carte img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;background:#ebe3dd}
+.corps{display:flex;flex-direction:column;gap:8px;flex:1;padding:16px 18px 18px}
+.carte h2{font-family:"Libre Caslon Display",Georgia,serif;font-weight:400;font-size:27px;line-height:1.15;margin:0}
+.carte h2 a{color:var(--encre);text-decoration:none}
+.carte h2 a::after{content:"";position:absolute;inset:0}
+.carte h2 a:focus-visible{outline:none}
+.niveau{margin:0;font-size:14px;font-weight:700;color:var(--brique)}
+.carte p{margin:0}
+.carte .ouvrir{margin-top:auto;padding-top:6px;font-weight:700;color:var(--bleu)}
+footer{max-width:1080px;margin:0 auto;padding:18px 20px 36px;border-top:1px solid var(--trait);font-size:14px;color:var(--doux)}
+footer p{margin:6px 0}
+.credits summary{cursor:pointer;width:max-content;max-width:100%}
+.credits[open]{margin-bottom:10px}
+footer a{color:inherit}
+@media (prefers-reduced-motion:reduce){.carte{transition:none}.carte:hover{transform:none}}
+</style>
+</head>
+<body>
+<div class="haut">
+<a class="site" href="../en/" title="Back to the FeschLab3D home page" aria-label="Back to the FeschLab3D home page"><span class="fleche" aria-hidden="true">←</span><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M8 1.6l5.2 1.9v4.2c0 3.3-2.2 5.8-5.2 6.8-3-1-5.2-3.5-5.2-6.8V3.5z"/><path d="M8 5.1l2 1.15v2.3L8 9.7l-2-1.15v-2.3z"/></svg><span>FeschLab3D</span></a>
+<span class="lang" role="group" aria-label="Language"><a href="./" lang="fr" hreflang="fr" data-langue="fr">FR</a><a href="en" lang="en" hreflang="en" data-langue="en" aria-current="page">EN</a></span>
+</div>
+<p class="beta"><strong>Beta</strong> · An educational project still being improved. Spotted a mistake or have an idea? Write to <a href="mailto:contact@feschlab3d.com">contact@feschlab3d.com</a>.</p>
+<header class="titre">
+<h1><img src="blason-models-256.png" srcset="blason-models-256.png 1x, blason-models-512.png 2x" alt="FeschLab3D Models" width="250" height="250"></h1>
+<p class="accroche">3D models to understand life and the Earth</p>
+<p class="intro">Each model opens in the browser, with nothing to install. Turn it, open it, click on a part to read its information card, with real sizes and sources. The models follow the French life and Earth sciences curriculum for middle school and high school, and they exist in English and French.</p>
+</header>
+<main>
+<h2 class="liste">The models</h2>
+<ul class="grille">
+<li class="carte">
+<img src="vignettes/cellules-en.jpg" alt="" width="720" height="450" loading="lazy">
+<div class="corps">
+<h2><a href="cellules/en">Cells in 3D</a></h2>
+<p class="niveau">Middle school and high school</p>
+<p>An animal cell, a plant cell, a bacterium and a yeast, cut in half: show or hide each component and read its information card.</p>
+<p class="ouvrir" aria-hidden="true">Open the model →</p>
+</div>
+</li>
+<li class="carte">
+<img src="vignettes/fibre-musculaire-en.jpg" alt="" width="720" height="450" loading="lazy">
+<div class="corps">
+<h2><a href="fibre-musculaire/en">The muscle fibre</a></h2>
+<p class="niveau">Grade 12</p>
+<p>From muscle to molecule: the fibre and its motor end plate, the reticulum, the contracting sarcomere and the neuromuscular junction.</p>
+<p class="ouvrir" aria-hidden="true">Open the model →</p>
+</div>
+</li>
+<li class="carte">
+<img src="vignettes/synapse-en.jpg" alt="" width="720" height="450" loading="lazy">
+<div class="corps">
+<h2><a href="synapse/en">The chemical synapse</a></h2>
+<p class="niveau">Middle school and grade 12</p>
+<p>A synapse of the cerebral cortex cut in half, transmission animated step by step, integration by the motor neuron, and exogenous molecules.</p>
+<p class="ouvrir" aria-hidden="true">Open the model →</p>
+</div>
+</li>
+<li class="carte">
+<img src="vignettes/subduction-en.jpg" alt="" width="720" height="450" loading="lazy">
+<div class="corps">
+<h2><a href="subduction/en">Andean subduction</a></h2>
+<p class="niveau">Middle school, grades 11 and 12</p>
+<p>The Nazca plate dives beneath South America: a true-to-scale block diagram over the last two million years.</p>
+<p class="ouvrir" aria-hidden="true">Open the model →</p>
+</div>
+</li>
+<li class="carte">
+<img src="vignettes/dentition-en.jpg" alt="" width="720" height="450" loading="lazy">
+<div class="corps">
+<h2><a href="dentition/en">Human dentition</a></h2>
+<p class="niveau">Grade 12, general science</p>
+<p>The upper and lower jaws at ten ages, from birth to adulthood: the teeth waiting in the bone, milk teeth being shed, and wisdom teeth.</p>
+<p class="ouvrir" aria-hidden="true">Open the model →</p>
+</div>
+</li>
+</ul>
+</main>
+<footer>
+<details class="credits"><summary>Credits and licence</summary>
+<p>FeschLab3D Models is developed by Jean-Philippe Monserrat with the help of artificial intelligence, as a teaching tool.</p>
+<p>© Jean-Philippe Monserrat · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en" rel="license">Models under the CC BY-NC-ND 4.0 licence</a></p>
+</details>
+<p>Contact: <a href="mailto:contact@feschlab3d.com">contact@feschlab3d.com</a> · <a href="../mentions-legales/">Legal notice</a></p>
+</footer>
+</body>
+</html>
